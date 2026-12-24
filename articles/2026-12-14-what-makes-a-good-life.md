@@ -85,3 +85,49 @@ Waldinger 也坦白，這個智慧不容易實踐。我們天生偏好快速解�
 
 本文受 Robert Waldinger 的 TED 演講〈What makes a good life? Lessons from the longest study on happiness〉啟發整理而成。  
 來源連結（TED 演講逐字稿頁）：<https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness/transcript>
+
+<div class="quiz" markdown="1">
+
+## 小測驗：讀完想一想
+
+**1. 哈佛成人發展研究最特別的地方是什麼？**
+- A. 只訪問了成功人士，樣本很集中
+- B. 自 1938 年起長期追蹤 724 人大半輩子的人生軌跡
+- C. 用問卷調查了全球上百萬人
+- D. 只研究人們退休之後的生活
+
+<details><summary>看答案</summary>答案：B。它看的不是某個瞬間的感受，而是完整的人生軌跡，一路追蹤到八十多歲。</details>
+
+**2. 累積數十年資料後，研究給出的最清楚訊息是什麼？**
+- A. 財富累積到一定程度，人就會快樂
+- B. 更努力工作、達成更多目標是幸福關鍵
+- C. 良好的關係讓人更快樂、更健康
+- D. 名聲與社會地位最能預測晚年健康
+
+<details><summary>看答案</summary>答案：C。關鍵不在財富或名聲，而在良好的關係。</details>
+
+**3. 文章如何區分「孤獨」和「獨處」？**
+- A. 兩者是同一件事，只是說法不同
+- B. 獨處可以是充電；孤獨是想連結卻連結不上的感受
+- C. 孤獨只發生在一個人住的時候
+- D. 獨處有害健康，孤獨則無害
+
+<details><summary>看答案</summary>答案：B。分辨這兩者，是照顧自己的第一步。</details>
+
+**4. 關於關係，研究發現下列哪一項最能預測晚年健康？**
+- A. 朋友的數量越多越好
+- B. 是否處於婚姻關係之中
+- C. 50 歲時對親近關係的滿意度
+- D. 社群媒體上的追蹤人數
+
+<details><summary>看答案</summary>答案：C。重要的是關係品質；50 歲時關係最滿意的人，80 歲時往往最健康。</details>
+
+**5. 文章說退休後最快樂的人，通常做了什麼？**
+- A. 繼續全職工作，維持收入
+- B. 主動把「工作夥伴」換成「生活玩伴」
+- C. 搬到沒有人認識自己的地方重新開始
+- D. 把時間全部留給自己，不再社交
+
+<details><summary>看答案</summary>答案：B。關係每個階段都需要重新耕耘，退休後要主動建立生活中的連結。</details>
+
+</div>

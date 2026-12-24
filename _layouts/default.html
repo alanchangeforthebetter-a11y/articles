@@ -11,7 +11,18 @@
 </head>
 <body>
 <header class="site-header"><a class="brand" href="{{ '/' | relative_url }}">每日吸取新知</a><span>一天一篇，慢慢讀</span></header>
+<div class="layout">
 <main>{{ content }}</main>
+<aside class="sidebar">
+  <h2>最新文章</h2>
+  <ul>
+  {% assign latest = site.pages | where_exp: "p", "p.path contains 'articles/'" | sort: "date" | reverse %}
+  {% for post in latest limit: 5 %}
+    <li><span class="side-date">{{ post.date | date: "%Y.%m.%d" }}</span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {% endfor %}
+  </ul>
+</aside>
+</div>
 <footer>取材自名人與 TED 演講，重新整理並標明來源。</footer>
 </body>
 </html>

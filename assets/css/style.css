@@ -18,3 +18,17 @@ a{color:inherit;text-decoration-color:#c9a87c;text-underline-offset:4px}a:hover{
 .cover,.thumb{width:100%;border-radius:14px;display:block;object-fit:cover}
 .cover{margin:18px 0 8px;aspect-ratio:16/9}
 .thumb{margin-bottom:18px;aspect-ratio:16/9}
+.layout{max-width:1080px;margin:auto;padding:0 24px;display:grid;grid-template-columns:minmax(0,760px) 240px;gap:56px;align-items:start}
+.layout main{max-width:none;margin:0;padding:0}
+.sidebar{position:sticky;top:32px;padding:64px 0 36px}
+.sidebar h2{font-size:16px;letter-spacing:.2em;color:var(--accent);font-family:"Noto Sans TC",sans-serif;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sidebar ul{list-style:none;margin:0;padding:0}
+.sidebar li{padding:12px 0;border-bottom:1px solid var(--line);line-height:1.6}
+.sidebar a{text-decoration:none;font-size:15px}
+.side-date{display:block;font:12px "Noto Sans TC",sans-serif;color:var(--muted);letter-spacing:.08em}
+.quiz{margin-top:56px;padding:28px;background:#f1e9da;border-radius:14px}
+.quiz h2{margin-top:0}
+.quiz details{margin:10px 0 22px;font-family:"Noto Sans TC",sans-serif;font-size:14px;color:var(--accent)}
+.quiz summary{cursor:pointer}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.sidebar{position:static;padding:0 0 40px}}
+@media(prefers-color-scheme:dark){.quiz{background:#2a241d}}

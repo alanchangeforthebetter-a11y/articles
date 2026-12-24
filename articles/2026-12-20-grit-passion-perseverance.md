@@ -79,3 +79,49 @@ Duckworth 年輕時離開管理顧問工作，轉而到紐約的公立學校教�
 ## 來源
 
 - Angela Lee Duckworth，〈Grit: The power of passion and perseverance〉，TED Talks Education 演講（2013）；本文演講標題與講者經查證，演講頁面：http://www.ted.com/talks/angela_lee_duckworth_the_key_to_success_grit.html
+
+<div class="quiz" markdown="1">
+
+## 小測驗：讀完想一想
+
+**1. Duckworth 對「毅力」（grit）的定義包含哪兩個部分？**
+- A. 天賦與運氣
+- B. 熱情與堅持
+- C. 速度與力量
+- D. 智商與社交能力
+
+<details><summary>看答案</summary>答案：B。毅力是對長期目標同時保有熱情與堅持，缺一不可。</details>
+
+**2. 芝加哥高中生的研究發現了什麼？**
+- A. 家庭收入完全決定能否畢業
+- B. 毅力分數較高的學生畢業可能性明顯更高，即使納入收入與測驗成績比較仍成立
+- C. 智商是畢業的唯一預測指標
+- D. 毅力與畢業毫無關係
+
+<details><summary>看答案</summary>答案：B。即使把家庭收入、標準化測驗成績與安全感納入比較，毅力的預測力仍然存在。</details>
+
+**3. 關於天賦與毅力的關係，文章說了什麼？**
+- A. 天賦高的人自然有毅力
+- B. 天賦不會自動帶來毅力，兩者常無關甚至負相關
+- C. 毅力完全由天賦決定
+- D. 有天賦的人不需要努力
+
+<details><summary>看答案</summary>答案：B。許多有天賦的人並沒有把承諾做完，「有天分」和「堅持到底」是兩件不同的事。</details>
+
+**4. 當家長和老師問 Duckworth 如何培養毅力時，她的誠實回答是什麼？**
+- A. 每天練習十小時
+- B. 她不知道，科學所知還很少
+- C. 只要獎勵就好
+- D. 毅力無法改變
+
+<details><summary>看答案</summary>答案：B。她坦承科學對於如何培養毅力所知還很少，成長型思維只是其中一條線索。</details>
+
+**5. 文章提醒，實踐毅力時遇到挫折，比較好的做法是什麼？**
+- A. 立刻換一個人生目標
+- B. 獨自硬撐、絕不休息
+- C. 換方法，不輕易換方向
+- D. 結論自己不適合
+
+<details><summary>看答案</summary>答案：C。進展卡住時先問策略哪裡不對、需要什麼協助；休息與恢復也是訓練的一部分。</details>
+
+</div>

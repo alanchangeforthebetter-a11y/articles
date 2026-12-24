@@ -63,3 +63,49 @@ Suzuki 認為最深遠的，是運動的保護效果。前額葉與海馬迴恰�
 ## 來源
 
 - Wendy Suzuki，〈The brain-changing benefits of exercise〉，TED 演講；本文內容經 TED Radio Hour 節目頁面查證：https://www.northcountrypublicradio.org/news/npr/1148805673/do-your-brain-a-favor-move-your-body
+
+<div class="quiz" markdown="1">
+
+## 小測驗：讀完想一想
+
+**1. 根據文章，單次運動對專注力的改善效果至少能持續多久？**
+- A. 約十分鐘
+- B. 至少兩小時
+- C. 整整一週
+- D. 只有運動當下
+
+<details><summary>看答案</summary>答案：B。Suzuki 實驗室的研究顯示，一次運動改善切換與集中注意力的效果至少持續兩小時。</details>
+
+**2. 規律運動讓海馬迴產生什麼變化，進而改善長期記憶？**
+- A. 海馬迴縮小，減少干擾
+- B. 海馬迴長出新腦細胞、體積增加
+- C. 海馬迴移到前額葉旁邊
+- D. 海馬迴停止形成新記憶
+
+<details><summary>看答案</summary>答案：B。運動能在海馬迴中催生新的腦細胞並增加其體積，進而改善長期記憶。</details>
+
+**3. 文章說運動時肌肉、肝臟與脂肪送出的訊號，進入大腦後會促使大腦做什麼？**
+- A. 釋放生長因子
+- B. 降低所有神經傳導物質
+- C. 停止分泌多巴胺
+- D. 讓血腦屏障關閉
+
+<details><summary>看答案</summary>答案：A。這些訊號穿過血腦屏障，促使大腦釋放生長因子，像替海馬迴澆水施肥。</details>
+
+**4. 為什麼 Suzuki 把規律運動形容為替大腦存「超級退休金」？**
+- A. 因為運動能治癒阿茲海默症
+- B. 因為運動讓前額葉與海馬迴更強壯，拉長疾病造成影響所需的時間
+- C. 因為運動後可以領取補助金
+- D. 因為運動能讓人提早退休
+
+<details><summary>看答案</summary>答案：B。運動無法治癒失智症，但能讓最易受老化影響的前額葉與海馬迴更大更強壯，延緩退化造成的影響。</details>
+
+**5. 根據文章，光是步行多久就能明顯改善情緒、降低焦慮？**
+- A. 一分鐘
+- B. 十分鐘
+- C. 兩小時
+- D. 一整天
+
+<details><summary>看答案</summary>答案：B。Suzuki 提到，光是步行十分鐘就能明顯改善情緒、降低焦慮，門檻比想像中低。</details>
+
+</div>
