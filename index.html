@@ -15,7 +15,7 @@ title: 文章列表
   </nav>
 </section>
 <section class="list" id="list">
-{% assign sorted = site.articles | sort: "date" | reverse %}
+{% assign sorted = site.pages | where_exp: "p", "p.path contains 'articles/'" | sort: "date" | reverse %}
 {% for post in sorted %}
   <article class="card" data-topic="{{ post.topic }}" data-text="{{ post.title }} {{ post.topic }} {{ post.description }} {{ post.tags | join: ' ' }}">
     <p class="meta">{{ post.date | date: "%Y.%m.%d" }} · {{ post.topic }}</p>
