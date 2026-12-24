@@ -10,7 +10,9 @@
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-<header class="site-header"><a class="brand" href="{{ '/' | relative_url }}">每日吸取新知</a><span>一天一篇，慢慢讀</span></header>
+<div id="progress"></div>
+<header class="site-header"><a class="brand" href="{{ '/' | relative_url }}">每日吸取新知</a><span class="header-right">一天一篇，慢慢讀
+<span class="font-switch" role="group" aria-label="字體大小"><button data-fs="0.92">小</button><button data-fs="1">中</button><button data-fs="1.12">大</button></span></span></header>
 <div class="layout">
 <main>{{ content }}</main>
 <aside class="sidebar">
@@ -24,5 +26,15 @@
 </aside>
 </div>
 <footer>取材自名人與 TED 演講，重新整理並標明來源。</footer>
+<button id="to-top" aria-label="回到頂部">↑</button>
+<script>
+const bar=document.getElementById('progress');
+addEventListener('scroll',()=>{const h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+const saved=localStorage.getItem('fs');if(saved)document.documentElement.style.setProperty('--fs',saved);
+document.querySelectorAll('.font-switch button').forEach(b=>b.onclick=()=>{document.documentElement.style.setProperty('--fs',b.dataset.fs);localStorage.setItem('fs',b.dataset.fs)});
+const topBtn=document.getElementById('to-top');
+addEventListener('scroll',()=>{topBtn.classList.toggle('show',scrollY>600)},{passive:true});
+topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+</script>
 </body>
 </html>

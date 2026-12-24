@@ -8,5 +8,17 @@ layout: default
   {% if page.source_url %}
   <aside class="source">來源演講：{% if page.source_speaker %}{{ page.source_speaker }}，{% endif %}<a href="{{ page.source_url }}" target="_blank" rel="noopener">{{ page.source_title | default: "原始演講" }}</a></aside>
   {% endif %}
+  {% assign sorted = site.pages | where_exp: "p", "p.path contains 'articles/'" | sort: "date" %}
+  {% for post in sorted %}
+    {% if post.url == page.url %}
+      {% assign idx = forloop.index0 %}
+    {% endif %}
+  {% endfor %}
+  {% assign prev_idx = idx | minus: 1 %}
+  {% assign next_idx = idx | plus: 1 %}
+  <nav class="prev-next">
+    {% if prev_idx >= 0 %}{% assign prev = sorted[prev_idx] %}<a class="pn" href="{{ prev.url | relative_url }}"><span>← 上一篇</span>{{ prev.title }}</a>{% else %}<span></span>{% endif %}
+    {% if next_idx < sorted.size %}{% assign nxt = sorted[next_idx] %}<a class="pn pn-next" href="{{ nxt.url | relative_url }}"><span>下一篇 →</span>{{ nxt.title }}</a>{% endif %}
+  </nav>
   <p class="back"><a href="{{ '/' | relative_url }}">← 回到文章列表</a></p>
 </article>
