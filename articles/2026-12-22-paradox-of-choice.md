@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "The paradox of choice"
 source_speaker: "Barry Schwartz"
 source_url: "https://hrzone.com/the-paradox-of-choice-by-barry-schwartz-ted-talk/"
+image: "/assets/images/2026-12-22-paradox-of-choice.webp"
 ---
 
 # 選擇越多，為什麼反而越不快樂：給生活留一個魚缸

@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "Inside the mind of a master procrastinator"
 source_speaker: "Tim Urban"
 source_url: "https://ed.ted.com/lessons/inside-the-mind-of-a-master-procrastinator-tim-urban/digdeeper"
+image: "/assets/images/2026-12-16-inside-the-procrastinators-mind.webp"
 ---
 
 # 拖延的大腦裡住著一隻猴子：為什麼我們總等到最後一刻

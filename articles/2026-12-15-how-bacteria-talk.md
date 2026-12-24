@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "How bacteria \"talk\""
 source_speaker: "Bonnie Bassler"
 source_url: "https://www.ted.com/talks/bonnie_bassler_how_bacteria_talk"
+image: "/assets/images/2026-12-15-how-bacteria-talk.webp"
 ---
 
 # 細菌也會聊天：看不見的化學語言如何改變醫學

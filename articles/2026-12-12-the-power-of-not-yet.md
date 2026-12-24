@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "The power of believing that you can improve"
 source_speaker: "Carol Dweck"
 source_url: "https://www.ted.com/speakers/carol_dweck"
+image: "/assets/images/2026-12-12-the-power-of-not-yet.webp"
 ---
 
 # 「還沒做到」的力量：把失敗變成學習的路

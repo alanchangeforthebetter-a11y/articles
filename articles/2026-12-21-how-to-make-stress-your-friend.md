@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "How to make stress your friend"
 source_speaker: "Kelly McGonigal"
 source_url: "https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend/transcript"
+image: "/assets/images/2026-12-21-how-to-make-stress-your-friend.webp"
 ---
 
 # 壓力不一定是敵人：你怎麼看待它，身體就怎麼回應

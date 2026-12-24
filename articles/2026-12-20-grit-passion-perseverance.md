@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "Grit: The power of passion and perseverance"
 source_speaker: "Angela Lee Duckworth"
 source_url: "http://www.ted.com/talks/angela_lee_duckworth_the_key_to_success_grit.html"
+image: "/assets/images/2026-12-20-grit-passion-perseverance.webp"
 ---
 
 # 把人生跑成馬拉松：毅力為什麼比天賦更能預測走多遠

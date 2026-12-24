@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "How trees talk to each other"
 source_speaker: "Suzanne Simard"
 source_url: "https://www.ted.com/blog/forest-for-the-trees-suzanne-simard-at-tedsummit/"
+image: "/assets/images/2026-12-19-how-trees-talk.webp"
 ---
 
 # 森林不是一排樹，而是一張網：樹木如何透過真菌互相照應

@@ -18,6 +18,7 @@ title: 文章列表
 {% assign sorted = site.pages | where_exp: "p", "p.path contains 'articles/'" | sort: "date" | reverse %}
 {% for post in sorted %}
   <article class="card" data-topic="{{ post.topic }}" data-text="{{ post.title }} {{ post.topic }} {{ post.description }} {{ post.tags | join: ' ' }}">
+    {% if post.image %}<a href="{{ post.url | relative_url }}"><img class="thumb" src="{{ post.image | relative_url }}" alt="{{ post.title }}" loading="lazy"></a>{% endif %}
     <p class="meta">{{ post.date | date: "%Y.%m.%d" }} · {{ post.topic }}</p>
     <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
     <p>{{ post.description }}</p>

@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "What makes a good life? Lessons from the longest study on happiness"
 source_speaker: "Robert Waldinger"
 source_url: "https://www.ted.com/talks/robert_waldinger_what_makes_a_good_life_lessons_from_the_longest_study_on_happiness/transcript"
+image: "/assets/images/2026-12-14-what-makes-a-good-life.webp"
 ---
 
 # 什麼讓人生過得好：75 年研究給的簡單答案

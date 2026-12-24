@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "How reliable is your memory?"
 source_speaker: "Elizabeth Loftus"
 source_url: "https://www.ted.com/talks/elizabeth_loftus_the_fiction_of_memory.html"
+image: "/assets/images/2026-12-23-how-reliable-is-your-memory.webp"
 ---
 
 # 記憶不是錄影帶：為什麼我們會記得沒發生過的事

@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "The brain-changing benefits of exercise"
 source_speaker: "Wendy Suzuki"
 source_url: "https://www.northcountrypublicradio.org/news/npr/1148805673/do-your-brain-a-favor-move-your-body"
+image: "/assets/images/2026-12-17-brain-changing-benefits-of-exercise.webp"
 ---
 
 # 運動不只練身體，也在重塑大腦：專注、記憶與情緒的免費投資

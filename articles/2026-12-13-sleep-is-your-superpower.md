@@ -9,6 +9,7 @@ language: "zh-TW"
 source_title: "Sleep is your superpower"
 source_speaker: "Matt Walker"
 source_url: "https://news.berkeley.edu/2019/05/13/walker-tedtalk/"
+image: "/assets/images/2026-12-13-sleep-is-your-superpower.webp"
 ---
 
 # 睡眠是你的超能力：睡好，才學得好也活得好
