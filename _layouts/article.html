@@ -1,0 +1,11 @@
+---
+layout: default
+---
+<article class="article">
+  <p class="meta">{{ page.date | date: "%Y 年 %-m 月 %-d 日" }}{% if page.topic %} · {{ page.topic }}{% endif %}</p>
+  <div class="prose">{{ content }}</div>
+  {% if page.source_url %}
+  <aside class="source">來源演講：{% if page.source_speaker %}{{ page.source_speaker }}，{% endif %}<a href="{{ page.source_url }}" target="_blank" rel="noopener">{{ page.source_title | default: "原始演講" }}</a></aside>
+  {% endif %}
+  <p class="back"><a href="{{ '/' | relative_url }}">← 回到文章列表</a></p>
+</article>
