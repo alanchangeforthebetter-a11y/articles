@@ -1,0 +1,17 @@
+title: 每日吸取新知
+description: 每天一篇中文文章，慢慢累積看世界的新角度。
+lang: zh-TW
+markdown: kramdown
+permalink: pretty
+collections:
+  articles:
+    output: true
+    permalink: /articles/:name/
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+exclude:
+  - README.md

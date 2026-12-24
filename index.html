@@ -1,0 +1,33 @@
+---
+layout: default
+title: 文章列表
+---
+<section class="hero">
+  <p class="eyebrow">自我提升 · 健康管理 · 人生智慧 · 科學新知</p>
+  <h1>每天讀一篇，<br>慢慢累積看世界的新角度。</h1>
+  <input id="search" type="search" placeholder="搜尋標題、主題或關鍵字…" aria-label="搜尋文章">
+  <nav class="filters" aria-label="主題篩選">
+    <button data-topic="全部" class="active">全部</button>
+    <button data-topic="自我提升">自我提升</button>
+    <button data-topic="健康管理">健康管理</button>
+    <button data-topic="人生智慧">人生智慧</button>
+    <button data-topic="科學新知">科學新知</button>
+  </nav>
+</section>
+<section class="list" id="list">
+{% assign sorted = site.articles | sort: "date" | reverse %}
+{% for post in sorted %}
+  <article class="card" data-topic="{{ post.topic }}" data-text="{{ post.title }} {{ post.topic }} {{ post.description }} {{ post.tags | join: ' ' }}">
+    <p class="meta">{{ post.date | date: "%Y.%m.%d" }} · {{ post.topic }}</p>
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+    <p>{{ post.description }}</p>
+  </article>
+{% endfor %}
+</section>
+<p id="empty" hidden>找不到符合的文章，換個關鍵字試試。</p>
+<script>
+const q=document.getElementById('search'),cards=[...document.querySelectorAll('.card')];let topic='全部';
+function render(){let n=0;cards.forEach(c=>{const ok=(topic==='全部'||c.dataset.topic===topic)&&c.dataset.text.toLowerCase().includes(q.value.trim().toLowerCase());c.hidden=!ok;if(ok)n++});document.getElementById('empty').hidden=n>0}
+q.addEventListener('input',render);
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');topic=b.dataset.topic;render()});
+</script>
